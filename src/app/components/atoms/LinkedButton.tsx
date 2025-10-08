@@ -1,4 +1,4 @@
-import { Button, ButtonProps } from "@mui/material";
+import { IconButton, ButtonProps } from "@mui/material";
 
 interface LinkedButtonProps extends ButtonProps<"a"> {
   href: string;
@@ -11,9 +11,9 @@ export const LinkedButton = ({
   ...rest
 }: LinkedButtonProps) => {
   return (
-    <Button
+    <IconButton
       component="a"
-      fullWidth
+      width="100%"
       href={href}
       target="_blank"
       rel="noopener noreferrer"
@@ -21,6 +21,6 @@ export const LinkedButton = ({
       {...rest}
     >
       {children}
-    </Button>
+    </IconButton>
   );
 };

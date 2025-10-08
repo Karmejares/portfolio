@@ -1,8 +1,8 @@
 "use client";
 
 import { useState } from "react";
-import IntroScreen from "./components/Introduction";
-import MainPortfolio from "./components/MainPortfolio";
+import { IntroScreen } from "./components/PortfolioMain/components";
+import PortfolioMain from "./components/PortfolioMain/PortfolioMain";
 
 export default function Home() {
   const [showIntro, setShowIntro] = useState(true);
@@ -10,6 +10,6 @@ export default function Home() {
   return showIntro ? (
     <IntroScreen onFinish={() => setShowIntro(false)} />
   ) : (
-    <MainPortfolio />
+    <PortfolioMain />
   );
 }

@@ -1,12 +1,22 @@
 import { Paper, PaperProps } from "@mui/material";
 
-export const CustomPaper = ({ children, sx, ...rest }: PaperProps) => {
+interface CustomPaperProps extends PaperProps {
+  children: React.ReactNode;
+  bgcolor?: string;
+}
+
+export const CustomPaper = ({
+  children,
+  sx,
+  bgcolor = "#1E1E1E",
+  ...rest
+}: CustomPaperProps) => {
   return (
     <Paper
       sx={{
-        borderRadius: 12,
+        borderRadius: 3,
         p: 4,
-        elevation: 3,
+        bgcolor: bgcolor,
         ...sx,
       }}
       {...rest}
