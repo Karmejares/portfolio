@@ -6,14 +6,19 @@ import ContentCopyIcon from "@mui/icons-material/ContentCopy";
 import EmailIcon from "@mui/icons-material/Email";
 import { useState } from "react";
 import { CustomPaper } from "@/app/components/atoms";
+import { sub } from "framer-motion/client";
 
 export const EmailForm = () => {
   const [emailCopied, setEmailCopied] = useState(false);
 
   const handleSend = () => {
     const to = "jamesmoncada0120@gmail.com";
+    const subject = "Me interesaría ponerme en contacto contigo";
+    const body = "Hola James,\n\nMe gustaría ponerme en contacto contigo.";
 
-    window.location.href = `mailto:${to}`;
+    window.location.href = `mailto:${to}${
+      subject ? `?subject=${encodeURIComponent(subject)}` : ""
+    }${body ? `&body=${encodeURIComponent(body)}` : ""}`;
   };
   const handleCopy = () => {
     navigator.clipboard.writeText("jamesmoncada0120@gmail.com");
