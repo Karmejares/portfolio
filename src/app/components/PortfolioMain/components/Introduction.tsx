@@ -8,9 +8,9 @@ export const IntroScreen = ({ onFinish }: { onFinish: () => void }) => {
   const [step, setStep] = useState(0);
 
   const phrases = [
-    "Soy James - desarrollador web.",
-    "Mas que en codigo, me enfoco en aprender los conceptos para que el producto que entregue al proyecto venga con mayor valor posible.",
-    "Sin más preámbulos, Bienvenido a mi portafolio.",
+    "Soy James, desarrollador web.",
+    "Más que en el código, me enfoco en aprender los conceptos para que el producto que entregue al proyecto aporte el mayor valor posible.",
+    "¡Bienvenido a mi portafolio!",
   ];
 
   const handleNext = () => {

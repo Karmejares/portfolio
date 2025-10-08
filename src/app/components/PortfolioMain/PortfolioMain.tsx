@@ -52,7 +52,7 @@ export default function MainPortfolio() {
       </AppBar>
 
       <Box ref={homeRef} sx={{ pt: 10, p: 4, margin: 2 }}>
-        <Fade in={visibleSections.home} timeout={600}>
+        <Fade in={visibleSections.home} timeout={800}>
           <Box
             sx={{
               display: "grid",
@@ -93,7 +93,7 @@ export default function MainPortfolio() {
       </Box>
 
       <PortfolioSection ref={projectsRef}>
-        <Fade in={visibleSections.projects} timeout={600}>
+        <Fade in={visibleSections.projects} timeout={800}>
           <Box>
             <ProjectsCard />
           </Box>
@@ -101,7 +101,7 @@ export default function MainPortfolio() {
       </PortfolioSection>
 
       <PortfolioSection ref={aboutRef}>
-        <Fade in={visibleSections.about} timeout={600}>
+        <Fade in={visibleSections.about} timeout={800}>
           <Box>
             <Box
               sx={{
