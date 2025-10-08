@@ -13,12 +13,11 @@ export const EmailForm = () => {
 
   const handleSend = () => {
     const to = "jamesmoncada0120@gmail.com";
-    const subject = "Me interesaría ponerme en contacto contigo";
-    const body = "Hola James,\n\nMe gustaría ponerme en contacto contigo.";
+    const subject = "Nos interesara ponernos en contacto contigo";
 
     window.location.href = `mailto:${to}${
       subject ? `?subject=${encodeURIComponent(subject)}` : ""
-    }${body ? `&body=${encodeURIComponent(body)}` : ""}`;
+    }`;
   };
   const handleCopy = () => {
     navigator.clipboard.writeText("jamesmoncada0120@gmail.com");
