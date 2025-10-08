@@ -9,7 +9,7 @@ export const IntroScreen = ({ onFinish }: { onFinish: () => void }) => {
 
   const phrases = [
     "Soy James, desarrollador web.",
-    "Más que en el código, me enfoco en aprender los conceptos para que el producto que entregue al proyecto aporte el mayor valor posible.",
+    "Más que en el código, me enfoco en los conceptos que me permiten entregar un producto eficiente, escalable y de alto valor.",
     "¡Bienvenido a mi portafolio!",
   ];
 
