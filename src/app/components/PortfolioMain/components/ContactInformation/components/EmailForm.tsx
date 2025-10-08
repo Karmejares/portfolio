@@ -13,7 +13,7 @@ export const EmailForm = () => {
 
   const handleSend = () => {
     const to = "jamesmoncada0120@gmail.com";
-    const subject = "Nos interesara ponernos en contacto contigo";
+    const subject = "Nos interesa ponernos en contacto contigo";
 
     window.location.href = `mailto:${to}${
       subject ? `?subject=${encodeURIComponent(subject)}` : ""
